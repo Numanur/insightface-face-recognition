@@ -1,0 +1,9 @@
+.vscode
+dataset/
+myenv/
+1capture_faces.py
+2train_model.py
+3arec.py
+3rec_face.py
+classifier.pkl
+v1rec2.py
